@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 15:07",
+  "updated": "2026-11-29 14:39",
   "categories": {
     "🤖 AI / Agent 项目": [
       {
@@ -289,6 +289,14 @@
         "language": "Python",
         "updated_at": "2026-10-31",
         "added": "2026-10-31"
+      },
+      {
+        "full_name": "NVIDIA/auto-ontology",
+        "stars": 17089,
+        "description": "AI 智能体自动化Python应用",
+        "language": "Python",
+        "updated_at": "2026-11-29",
+        "added": "2026-11-29"
       }
     ],
     "🌏 中文项目热点": [
