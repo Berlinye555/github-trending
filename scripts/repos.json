@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 22:26",
+  "updated": "2026-12-12 22:17",
   "categories": {
     "🤖 AI / Agent 项目": [
       {
@@ -571,6 +571,14 @@
         "language": "TypeScript",
         "updated_at": "2026-11-26",
         "added": "2026-11-26"
+      },
+      {
+        "full_name": "langbot-app/LangBot",
+        "stars": 23600,
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "updated_at": "2026-12-12",
+        "added": "2026-12-12"
       }
     ],
     "📹 量化交易与金融": [
