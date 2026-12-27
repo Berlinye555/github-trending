@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 13:17",
+  "updated": "2026-12-27 13:03",
   "categories": {
     "🤖 AI / Agent 项目": [
       {
@@ -587,6 +587,14 @@
         "language": "JavaScript",
         "updated_at": "2026-12-20",
         "added": "2026-12-20"
+      },
+      {
+        "full_name": "78/xiaozhi-esp32",
+        "stars": 35148,
+        "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+        "language": "C++",
+        "updated_at": "2026-12-27",
+        "added": "2026-12-27"
       }
     ],
     "📹 量化交易与金融": [
